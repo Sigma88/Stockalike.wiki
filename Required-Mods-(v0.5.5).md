@@ -92,7 +92,7 @@
 <tr>
 <tr>
 <td>
-<a href="http://forum.kerbalspaceprogram.com/index.php?/topic/140580-0/">Kronometer</a>
+<a href="http://forum.kerbalspaceprogram.com/index.php?/topic/161218-0/">Kronometer</a>
 </td>
 <td align="center">
 <u><a href="https://github.com/StollD/Kronometer/releases/download/v1.3.1-1/Kronometer.v1.3.1-1.zip">v1.3.1-1</a></u>
