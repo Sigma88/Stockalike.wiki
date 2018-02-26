@@ -8,7 +8,7 @@
 
 **Note:**<br>
 The mod is available on CKAN<br>
-Make sure you don't update the required mods since the latest release is not always supported by SASS.
+Make sure you don't update the required mods since the latest release is not always supported.
 
 
 **Note2:**<br>
