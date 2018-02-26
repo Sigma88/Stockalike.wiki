@@ -3,7 +3,7 @@
 - Start from a fresh install of KSP 1.3.1
 - Download [SASS v0.5.5](https://github.com/Sigma88/Stockalike/releases/tag/v0.5.5)
 - Extract the folder `GameData/StockalikeSolarSystem` from the archive into your `GameData` folder
-- Install all the [Required Mods](https://github.com/Sigma88/Galactic-Neighborhood/wiki/Required-Mods-(v0.5.5))
+- Install all the [Required Mods](https://github.com/Sigma88/Stockalike/wiki/Required-Mods-(v0.5.5))
 
 
 **Note:**<br>
