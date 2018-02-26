@@ -20,7 +20,7 @@
 <a href="https://forum.kerbalspaceprogram.com/index.php?/topic/165854--/"><b>Sigma Dimensions</b></a>
 </td>
 <td align="center">
-<u><a href="https://github.com/Sigma88/Sigma-Dimensions/releases/download/v0.9.6/Sigma-Dimensions.v0.9.6.zip">v0.9.6</a></u>
+<u><a href="http://forum.kerbalspaceprogram.com/index.php?/topic/126548-0/">v0.9.6</a></u>
 </td>
 </tr>
 </tbody>
